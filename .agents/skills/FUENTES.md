@@ -2,7 +2,7 @@
 
 Los roles (`jefe-de-proyecto`, `programador-analista`, `disenador-grafico`, `investigador`)
 y `marca-tecnotics` son de Generador de Proyectos IA Tecnotics. Las demás son open source.
-Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET.
+Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET, Arte.
 
 | Skill | Rol | Paquete | Origen | Licencia |
 |---|---|---|---|---|
@@ -27,3 +27,5 @@ Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET.
 | `csharp-async` | programador-analista | Escritorio .NET | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/csharp-async | MIT |
 | `dotnet-best-practices` | programador-analista | Escritorio .NET | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/dotnet-best-practices | MIT |
 | `dotnet-upgrade` | programador-analista | Escritorio .NET | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/dotnet-upgrade | MIT |
+| `algorithmic-art` | disenador-grafico | Arte | https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/algorithmic-art | Apache-2.0 |
+| `canvas-design` | disenador-grafico | Arte | https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/canvas-design | Apache-2.0 |

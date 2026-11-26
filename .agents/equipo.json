@@ -1,6 +1,7 @@
 {
   "paquetes": [
-    "escritorio-dotnet"
+    "escritorio-dotnet",
+    "arte"
   ],
   "extra": [],
   "desactivadas": []
