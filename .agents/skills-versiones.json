@@ -1,0 +1,7 @@
+{
+  "run-tests": {
+    "url": "https://github.com/dotnet/skills",
+    "ruta": "plugins/dotnet-test/skills/run-tests",
+    "commit": "1f140e794226d096eef7096b87bb28b4269da9a1"
+  }
+}

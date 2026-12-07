@@ -19,7 +19,7 @@ Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET, Arte.
 | `frontend-design` | disenador-grafico | Base | https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/frontend-design | Apache-2.0 |
 | `theme-factory` | disenador-grafico | Base | https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/theme-factory | Apache-2.0 |
 | `deep-research` | investigador | Base | https://github.com/staruhub/ClaudeSkills/tree/66e02d23642f/skills/Geek-skills-deep-research | MIT |
-| `run-tests` | programador-analista | Escritorio .NET | https://github.com/dotnet/skills/tree/a273ceb82334/plugins/dotnet-test/skills/run-tests | MIT |
+| `run-tests` | programador-analista | Escritorio .NET | https://github.com/dotnet/skills/tree/1f140e794226/plugins/dotnet-test/skills/run-tests | MIT |
 | `analyzing-dotnet-performance` | programador-analista | Escritorio .NET | https://github.com/dotnet/skills/tree/a273ceb82334/plugins/dotnet-diag/skills/analyzing-dotnet-performance | MIT |
 | `winforms-expert` | programador-analista | Escritorio .NET | https://github.com/dotnet/skills/tree/a273ceb82334/plugins/dotnet-winforms/skills/winforms-expert | MIT |
 | `wpf` | programador-analista | Escritorio .NET | https://github.com/managedcode/dotnet-skills/tree/6c69830ec1b8/catalog/Frameworks/WPF/skills/wpf | MIT |

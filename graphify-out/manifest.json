@@ -1,0 +1,386 @@
+{
+  "Turing.sln": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.965257,
+    "ast_hash": "fe8299bef2e0cea03e8e9bae1a367588",
+    "semantic_hash": ""
+  },
+  "guardar.sh": {
+    "mtime": 1795721752.4284832,
+    "seen": 1795721755.965263,
+    "ast_hash": "000efb618348ca73c87248f3f60a94a4",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/Branding.cs": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652655,
+    "ast_hash": "28691ebc3e55f8056de54d2d087a2b92",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/Program.cs": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652667,
+    "ast_hash": "5da32cb8bbca36e0e1bf6818d820850b",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/SensorDriver.cs": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652677,
+    "ast_hash": "c1077f2501e0a930d0c764b3dc1458da",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/SettingsForm.cs": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652684,
+    "ast_hash": "70c73ce5ba07df72574306faed2d6711",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/TrayContext.cs": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652696,
+    "ast_hash": "450f41ade19752b21f424c78903c72dc",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/Turing.App.csproj": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9652703,
+    "ast_hash": "d0510d037b6cb98adc454061a18682ed",
+    "semantic_hash": ""
+  },
+  "src/Turing.Device/IDisplayDevice.cs": {
+    "mtime": 1795721752.1977384,
+    "seen": 1795721755.965271,
+    "ast_hash": "86c0376e31ff701f228c40470deb9242",
+    "semantic_hash": ""
+  },
+  "src/Turing.Device/Rgb565.cs": {
+    "mtime": 1795721752.1977384,
+    "seen": 1795721755.9652717,
+    "ast_hash": "0a780ae9beafd055c1d3f99789f494d0",
+    "semantic_hash": ""
+  },
+  "src/Turing.Device/SerialDisplay.cs": {
+    "mtime": 1795721752.1988444,
+    "seen": 1795721755.9652727,
+    "ast_hash": "0637fb44812b44ba719274cd23f5dfd1",
+    "semantic_hash": ""
+  },
+  "src/Turing.Device/Turing.Device.csproj": {
+    "mtime": 1795721752.1988444,
+    "seen": 1795721755.9652739,
+    "ast_hash": "6b9be3c09ca31701f25808577a64eb1f",
+    "semantic_hash": ""
+  },
+  "src/Turing.Device/TuringRevA.cs": {
+    "mtime": 1795721752.1988444,
+    "seen": 1795721755.9652746,
+    "ast_hash": "a1d93cb0ca11da64df91594c7fc5c862",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/AppSettings.cs": {
+    "mtime": 1795721752.1988444,
+    "seen": 1795721755.9652753,
+    "ast_hash": "a4e829890e967e222c1a360939937aca",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/AutoStart.cs": {
+    "mtime": 1795721752.200055,
+    "seen": 1795721755.9652765,
+    "ast_hash": "18a8ef0b1c895bd3f6217b345830be5c",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/Diagnostics.cs": {
+    "mtime": 1795721752.200055,
+    "seen": 1795721755.9652774,
+    "ast_hash": "3e5a5253412a9ad215b8f4b2358119be",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/Log.cs": {
+    "mtime": 1795721752.200055,
+    "seen": 1795721755.9652781,
+    "ast_hash": "57c02772799e04f2a4f1e4138538285d",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/MonitorService.cs": {
+    "mtime": 1795721752.2010534,
+    "seen": 1795721755.9652793,
+    "ast_hash": "dfa0a6474ac6ddc9dd8bb0474f3fd9d6",
+    "semantic_hash": ""
+  },
+  "src/Turing.Engine/Turing.Engine.csproj": {
+    "mtime": 1795721752.2010534,
+    "seen": 1795721755.96528,
+    "ast_hash": "c4241e0d24c9df1dbf64652206983b69",
+    "semantic_hash": ""
+  },
+  "src/Turing.Monitor/Program.cs": {
+    "mtime": 1795721752.2020533,
+    "seen": 1795721755.965281,
+    "ast_hash": "564614820afaadc482262fc1bd1db570",
+    "semantic_hash": ""
+  },
+  "src/Turing.Monitor/Turing.Monitor.csproj": {
+    "mtime": 1795721752.2020533,
+    "seen": 1795721755.9652817,
+    "ast_hash": "93ba79b7dcb9d3d11b13ec0435dfd3ff",
+    "semantic_hash": ""
+  },
+  "src/Turing.Probe/Program.cs": {
+    "mtime": 1795721752.2040527,
+    "seen": 1795721755.965283,
+    "ast_hash": "2d7a5716b83c3b6b6fdacae420f0afd4",
+    "semantic_hash": ""
+  },
+  "src/Turing.Probe/Turing.Probe.csproj": {
+    "mtime": 1795721752.2040527,
+    "seen": 1795721755.9652839,
+    "ast_hash": "eeb6bf90034c1e9ca588b1539737aa51",
+    "semantic_hash": ""
+  },
+  "src/Turing.Render/Renderer.cs": {
+    "mtime": 1795721752.2113783,
+    "seen": 1795721755.9652848,
+    "ast_hash": "b22197563c3e45f7f4610d5100ce236e",
+    "semantic_hash": ""
+  },
+  "src/Turing.Render/Turing.Render.csproj": {
+    "mtime": 1795721752.2113783,
+    "seen": 1795721755.9652858,
+    "ast_hash": "e8312e0d629502c9f2d29e5e2fe5a101",
+    "semantic_hash": ""
+  },
+  "src/Turing.Render/Widgets.cs": {
+    "mtime": 1795721752.2113783,
+    "seen": 1795721755.9652867,
+    "ast_hash": "ab6439a55862e2eb2ec63a81aaa1b907",
+    "semantic_hash": ""
+  },
+  "src/Turing.Sensors/FakeSensorSource.cs": {
+    "mtime": 1795721752.2126946,
+    "seen": 1795721755.9652877,
+    "ast_hash": "b83e456ee3567c5551a27d0126ab50f8",
+    "semantic_hash": ""
+  },
+  "src/Turing.Sensors/HardwareSensorSource.cs": {
+    "mtime": 1795721752.2126946,
+    "seen": 1795721755.9652886,
+    "ast_hash": "ffbfff7cf257380b70f39e5f8c45bfaf",
+    "semantic_hash": ""
+  },
+  "src/Turing.Sensors/ISensorSource.cs": {
+    "mtime": 1795721752.2126946,
+    "seen": 1795721755.9652894,
+    "ast_hash": "0cb56df165ff66c7565c7d9273be187c",
+    "semantic_hash": ""
+  },
+  "src/Turing.Sensors/SystemCounters.cs": {
+    "mtime": 1795721752.213878,
+    "seen": 1795721755.9652903,
+    "ast_hash": "ae8b9a0f8e0e2fd46d4ce08e91f30f8a",
+    "semantic_hash": ""
+  },
+  "src/Turing.Sensors/Turing.Sensors.csproj": {
+    "mtime": 1795721752.213878,
+    "seen": 1795721755.965291,
+    "ast_hash": "4ec6e8099515b9a3a6f12b342d16c6ed",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/basico-horizontal.json": {
+    "mtime": 1795721752.2148776,
+    "seen": 1795721755.9652917,
+    "ast_hash": "1489b4158e9516ff5324562950342262",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/basico-vertical.json": {
+    "mtime": 1795721752.2154553,
+    "seen": 1795721755.9652927,
+    "ast_hash": "0e3b37c612015e4e153189d68ebd74d1",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/tecnotics-horizontal/theme.json": {
+    "mtime": 1795721752.2158687,
+    "seen": 1795721755.9652936,
+    "ast_hash": "17f8046d4bac9963503e12c2e7445c7b",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/tecnotics-vertical/theme.json": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9652944,
+    "ast_hash": "616eff1568542e82e37c8c01df2542f9",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/ThemeLoader.cs": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9652953,
+    "ast_hash": "b34f6768095d5c07f2fd8d1b37f85225",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/ThemeModel.cs": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965296,
+    "ast_hash": "a6b4340e9e0f2962432fada92035a8d7",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/ThemeStore.cs": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965297,
+    "ast_hash": "527d5f97b76b73f620d5976b28c450ae",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Turing.Themes.csproj": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965298,
+    "ast_hash": "f41e1b6509851980ba1230e933dc6b58",
+    "semantic_hash": ""
+  },
+  "tools/analisis/convertir_temas.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9652987,
+    "ast_hash": "c33ff5691fcf2b8105b7d2345619da9a",
+    "semantic_hash": ""
+  },
+  "tools/analisis/exportar_temas.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9652991,
+    "ast_hash": "4457c4f14c8595ae0bae31c245ba26c0",
+    "semantic_hash": ""
+  },
+  "tools/analisis/knowncolors.json": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9653003,
+    "ast_hash": "1a8ee48cbdb5095c367c2746805cfa6a",
+    "semantic_hash": ""
+  },
+  "tools/analisis/nrbf.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965301,
+    "ast_hash": "038713094a7e87ac9d80f0f0f47a9e2d",
+    "semantic_hash": ""
+  },
+  "tools/analisis/traducir_fondo.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9653022,
+    "ast_hash": "df986006765fc734fef8814ca9080138",
+    "semantic_hash": ""
+  },
+  "tools/generar_icono.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965303,
+    "ast_hash": "c177c8bdde66c2430cc11984c7697b0a",
+    "semantic_hash": ""
+  },
+  "tools/generar_tema_tecnotics.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.965304,
+    "ast_hash": "34d23a422024608ba4a30e76f20ed3eb",
+    "semantic_hash": ""
+  },
+  "tools/generar_temas_basicos.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9653049,
+    "ast_hash": "828eb8ed7636a0c1ee29744b2495c836",
+    "semantic_hash": ""
+  },
+  "tools/simulador.py": {
+    "mtime": 1795721752.2176237,
+    "seen": 1795721755.9653056,
+    "ast_hash": "acce7bac846e66c34a788f26c3a7ab0d",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796330236.3077466,
+    "seen": 1796330274.1036274,
+    "ast_hash": "0fd68fdb598568ec270260d78dc24154",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795721753.3494773,
+    "seen": 1795721755.9653075,
+    "ast_hash": "4b9885e077a99d5a8fd6259b40aa3931",
+    "semantic_hash": ""
+  },
+  "COMO-CREAR-TEMAS.md": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9653084,
+    "ast_hash": "60716d47d878f7ed37b75ed1f4edeaf9",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9653091,
+    "ast_hash": "8ccf693ec5b3acc4c4c5d8c0d3b0a3e8",
+    "semantic_hash": ""
+  },
+  "docs/BITACORA.md": {
+    "mtime": 1795721752.414779,
+    "seen": 1795721755.9653099,
+    "ast_hash": "9379c298cfe89d7a651435fd6918e87d",
+    "semantic_hash": ""
+  },
+  "docs/DECISIONES.md": {
+    "mtime": 1795721752.414779,
+    "seen": 1795721755.9653108,
+    "ast_hash": "91f65ef922b43326659408d51100a645",
+    "semantic_hash": ""
+  },
+  "docs/ESTADO.md": {
+    "mtime": 1795721752.414779,
+    "seen": 1795721755.9653115,
+    "ast_hash": "42dc30cf69d9ea6e06f9d834ec7f592c",
+    "semantic_hash": ""
+  },
+  "docs/PROYECTO.md": {
+    "mtime": 1795721752.4284832,
+    "seen": 1795721755.9653122,
+    "ast_hash": "ba221a8e993e48771f05af5ad9ee17a1",
+    "semantic_hash": ""
+  },
+  "docs/diseno/README.md": {
+    "mtime": 1795721752.414779,
+    "seen": 1795721755.9653132,
+    "ast_hash": "5293fe6fa3b396a4fa854e39b7d8cdab",
+    "semantic_hash": ""
+  },
+  "docs/ideas/README.md": {
+    "mtime": 1795721752.414779,
+    "seen": 1795721755.9653144,
+    "ast_hash": "f1b3274a5cda5c380cec929477afd4d1",
+    "semantic_hash": ""
+  },
+  "docs/investigacion/README.md": {
+    "mtime": 1795721752.4284832,
+    "seen": 1795721755.965315,
+    "ast_hash": "131327fc304c6d540d1d604b8d7603b1",
+    "semantic_hash": ""
+  },
+  "docs/planes/README.md": {
+    "mtime": 1795721752.4284832,
+    "seen": 1795721755.965316,
+    "ast_hash": "06f8734690cdc3f56dbabc3b3138f8d7",
+    "semantic_hash": ""
+  },
+  "src/Turing.Render/Fonts/LICENCIA.txt": {
+    "mtime": 1795721752.2113783,
+    "seen": 1795721755.965317,
+    "ast_hash": "8eab6c0de3ce2a42c4d832e1611edb33",
+    "semantic_hash": ""
+  },
+  "src/Turing.App/Assets/logo.png": {
+    "mtime": 1795721752.182575,
+    "seen": 1795721755.9653182,
+    "ast_hash": "18acea170bc015c1bb7a6030cbd32597",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/tecnotics-horizontal/fondo.png": {
+    "mtime": 1795721752.2158687,
+    "seen": 1795721755.965319,
+    "ast_hash": "44e8ebf5eaf710aaec655f57bc2c98d0",
+    "semantic_hash": ""
+  },
+  "src/Turing.Themes/Builtin/tecnotics-vertical/fondo.png": {
+    "mtime": 1795721752.2158687,
+    "seen": 1795721755.9653196,
+    "ast_hash": "be94425e06ccb079f421dfed35f24cdc",
+    "semantic_hash": ""
+  }
+}
