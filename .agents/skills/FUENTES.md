@@ -1,11 +1,12 @@
 # Origen de las skills
 
-Los roles (`jefe-de-proyecto`, `programador-analista`, `disenador-grafico`, `investigador`)
-y `marca-tecnotics` son de Generador de Proyectos IA Tecnotics. Las demás son open source.
+Las skills de Base sin fuente externa y las identificadas como «propia» son de Generador de Proyectos IA Tecnotics.
 Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET, Arte.
 
 | Skill | Rol | Paquete | Origen | Licencia |
 |---|---|---|---|---|
+| `review-and-refactor` | programador-analista | Base | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/review-and-refactor | MIT |
+| `performance-profiler` | programador-analista | Base | https://github.com/JayRHa/agent-skills/tree/f9a456bf34c2/performance-profiler | MIT |
 | `brainstorming` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/brainstorming | MIT |
 | `writing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/writing-plans | MIT |
 | `executing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/executing-plans | MIT |
