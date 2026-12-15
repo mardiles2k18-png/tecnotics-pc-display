@@ -3,5 +3,30 @@
     "url": "https://github.com/dotnet/skills",
     "ruta": "plugins/dotnet-test/skills/run-tests",
     "commit": "1f140e794226d096eef7096b87bb28b4269da9a1"
+  },
+  "brainstorming": {
+    "url": "https://github.com/obra/superpowers",
+    "ruta": "skills/brainstorming",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "executing-plans": {
+    "url": "https://github.com/obra/superpowers",
+    "ruta": "skills/executing-plans",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "requesting-code-review": {
+    "url": "https://github.com/obra/superpowers",
+    "ruta": "skills/requesting-code-review",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "systematic-debugging": {
+    "url": "https://github.com/obra/superpowers",
+    "ruta": "skills/systematic-debugging",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "writing-plans": {
+    "url": "https://github.com/obra/superpowers",
+    "ruta": "skills/writing-plans",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
   }
 }

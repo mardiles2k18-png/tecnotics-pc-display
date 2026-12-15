@@ -288,9 +288,9 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796330236.3077466,
-    "seen": 1796330274.1036274,
-    "ast_hash": "0fd68fdb598568ec270260d78dc24154",
+    "mtime": 1796917766.0512235,
+    "seen": 1796917851.0861468,
+    "ast_hash": "34de256e6a3ced18e7b78d15c20374e5",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -381,6 +381,12 @@
     "mtime": 1795721752.2158687,
     "seen": 1795721755.9653196,
     "ast_hash": "be94425e06ccb079f421dfed35f24cdc",
+    "semantic_hash": ""
+  },
+  "docs/encargos/2026-12-05-iconos-tecnotics.md": {
+    "mtime": 1796645087.2125392,
+    "seen": 1796917851.0861628,
+    "ast_hash": "45e152f770207a0ce8d687c8293196ab",
     "semantic_hash": ""
   }
 }

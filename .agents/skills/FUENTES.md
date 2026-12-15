@@ -6,14 +6,14 @@ Paquetes elegidos (en `.agents/equipo.json`): Base, Escritorio .NET, Arte.
 
 | Skill | Rol | Paquete | Origen | Licencia |
 |---|---|---|---|---|
-| `brainstorming` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/brainstorming | MIT |
-| `writing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/writing-plans | MIT |
-| `executing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/executing-plans | MIT |
+| `brainstorming` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/brainstorming | MIT |
+| `writing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/writing-plans | MIT |
+| `executing-plans` | jefe-de-proyecto | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/executing-plans | MIT |
 | `github-release` | jefe-de-proyecto | Base | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/github-release | MIT |
 | `test-driven-development` | programador-analista | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/test-driven-development | MIT |
-| `systematic-debugging` | programador-analista | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/systematic-debugging | MIT |
+| `systematic-debugging` | programador-analista | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/systematic-debugging | MIT |
 | `verification-before-completion` | programador-analista | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/verification-before-completion | MIT |
-| `requesting-code-review` | programador-analista | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/requesting-code-review | MIT |
+| `requesting-code-review` | programador-analista | Base | https://github.com/obra/superpowers/tree/522986dabe61/skills/requesting-code-review | MIT |
 | `receiving-code-review` | programador-analista | Base | https://github.com/obra/superpowers/tree/22f0b463e7a5/skills/receiving-code-review | MIT |
 | `security-review` | programador-analista | Base | https://github.com/github/awesome-copilot/tree/93fc8b9ee3ef/skills/security-review | MIT |
 | `frontend-design` | disenador-grafico | Base | https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/frontend-design | Apache-2.0 |
