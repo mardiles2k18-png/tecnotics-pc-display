@@ -1,5 +1,6 @@
 {
   "paquetes": [
+    "watch",
     "escritorio-dotnet",
     "arte"
   ],
